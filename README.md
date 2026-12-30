@@ -1,5 +1,7 @@
 # 周易自動起卦系統
 
+[繁體中文](README.md) | [English](README.en.md)
+
 周易自動起卦
 
 ## 專案介紹

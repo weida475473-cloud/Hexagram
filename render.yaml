@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: hexagram-gui
+    runtime: docker
+    plan: free
+    healthCheckPath: /
